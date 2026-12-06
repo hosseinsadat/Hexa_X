@@ -1,0 +1,52 @@
+#pragma once
+
+#include "controller/hexa.hpp"
+
+struct HexaAutomaticControlParamsLeg {
+  float torque = 5;
+  uint32_t timeout = 200;
+};
+
+struct HexaAutomaticControlParams {
+  HexaAutomaticControlParamsLeg left;
+  HexaAutomaticControlParamsLeg right;
+};
+
+class HexaAutomaticControlConfigs {
+  private:
+  static constexpr const char* nvs_namespace = "hexa_automatic";
+  static constexpr const char* angle_threshold_key = "angle_th";
+  static constexpr const char* left_velocity_threshold_key = "left_vel_th";
+  static constexpr const char* right_velocity_threshold_key = "right_vel_th";
+
+  float angle_threshold = 0.286483699;
+  float left_velocity_threshold = 1.431169987;
+  float right_velocity_threshold = 1.431169987;
+
+  public:
+  void set_angle_threshold(float position_difference);
+  void set_left_velocity_threshold(float left_velocity_threshold);
+  void set_right_velocity_threshold(float right_velocity_threshold);
+  float get_angle_threshold();
+  float get_left_velocity_threshold();
+  float get_right_velocity_threshold();
+  void load();
+  void init();
+};
+
+class HexaAutomaticController : public HexaController {
+  private:
+  float right_timer = 0;
+  float left_timer = 0;
+  bool ro = false;
+  bool ri = false;
+  bool lo = false;
+  bool li = false;
+  HexaControllerOutput run(HexaControllerInput input);
+
+  public:
+  void reset();
+  HexaAutomaticControlConfigs configs;
+  HexaAutomaticControlParams params;
+  using HexaController::run;
+};

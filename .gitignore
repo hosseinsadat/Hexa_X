@@ -1,0 +1,5 @@
+build
+generated
+.cache
+managed_components
+dist

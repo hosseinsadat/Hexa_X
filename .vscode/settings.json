@@ -1,0 +1,67 @@
+{
+  "cSpell.words": [
+    "agmt",
+    "APSTA",
+    "BAUDRATE",
+    "bssid",
+    "Buadrate",
+    "codemodel",
+    "disconn",
+    "dlpcfg",
+    "dlpf",
+    "EINVAL",
+    "endchoice",
+    "endforeach",
+    "endmenu",
+    "FLOWCTRL",
+    "fumcare",
+    "Gopmur",
+    "hexa",
+    "jaythread",
+    "Kconfig",
+    "LOGD",
+    "Loggable",
+    "LOGI",
+    "logv",
+    "LOGW",
+    "mosi",
+    "netif",
+    "odrive",
+    "onchip",
+    "otadata",
+    "permill",
+    "quadhd",
+    "quadwp",
+    "rsource",
+    "rssi",
+    "SCLK",
+    "sdcard",
+    "sdmmc",
+    "SDSPI",
+    "sntp",
+    "SRCS",
+    "Ssp",
+    "twai",
+    "TXTFILES",
+    "wght",
+    "Wifis",
+    "Wmissing"
+  ],
+  "java.project.sourcePaths": [
+    "main/src/services"
+  ],
+  "idf.currentSetup": "C:\\esp\\v6.1.1\\esp-idf",
+  "idf.openOcdConfigs": [
+    "interface/ftdi/esp32_devkitj_v1.cfg",
+    "target/esp32.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32"
+  },
+  "clangd.path": "/home/ali/.espressif/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/home/ali/Documents/fum/care/miniature-universal-esp32/build"
+  ]
+}
